@@ -209,6 +209,13 @@ To assign it to a visual in Power BI Desktop, select the source visual and open 
 
 ![Student Performance Tooltip](Screenshots/student-tooltip.png)
 
+**Table Tooltip Preview**
+
+The report-page tooltip was tested by hovering over a table visual to display additional student performance details.
+
+![View Tooltip on Table](Screenshots/Tooltip-on-table.png)
+
+
 ## 7. Key DAX Measures
 
 The following measures document the main calculations used in the report. If a measure in the PBIX file has a different final expression or name, the expression saved in the PBIX model is authoritative.
