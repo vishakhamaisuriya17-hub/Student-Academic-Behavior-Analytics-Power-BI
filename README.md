@@ -1,251 +1,232 @@
-::: {align="center"}
-# 🎓 Student Performance Dashboard
+# 🎓 Student Academic & Behavior Analytics
 
-### An interactive academic analytics report built with Microsoft Power BI
+<p align="left">
+  <img src="https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI Dashboard">
+  <img src="https://img.shields.io/badge/DAX-Measures-246BCE?style=for-the-badge" alt="DAX Measures">
+  <img src="https://img.shields.io/badge/Data-CSV-2E8B57?style=for-the-badge&logo=files&logoColor=white" alt="CSV Data">
+  <img src="https://img.shields.io/badge/Project-Analytics-123B70?style=for-the-badge" alt="Analytics Project">
+</p>
 
-[![Power
-BI](https://img.shields.io/badge/Power%20BI-Report-F2C811?logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
-[![Status](https://img.shields.io/badge/Project-Completed-16834A)]()
-[![Dashboard](https://img.shields.io/badge/Focus-Student%20Analytics-246BCE)]()
+📊 A multi-page **Microsoft Power BI** project for exploring student academic performance, attendance records, and behavior patterns.
 
-**Explore student performance, academic scores, attendance, and
-behavioral patterns through a multi-page interactive dashboard.**
-:::
 
-------------------------------------------------------------------------
+**Repository:** [Student Academic & Behavior Analytics – Power BI](https://github.com/vishakhamaisuriya17-hub/Student-Academic-Behavior-Analytics-Power-BI)
 
-## 📌 Project Overview
+---
 
-The **Student Performance Dashboard** is a Power BI project designed to
-present student-related academic information in a clear, interactive,
-and visually consistent format. It brings together student details,
-subject scores, term-wise performance, attendance records, and
-behavioral observations.
+## Project at a Glance
 
-The report is organized into four pages:
+| Item | Details |
+|---|---|
+| Project type | Interactive Business Intelligence dashboard |
+| Tool | Microsoft Power BI Desktop |
+| Main focus | Academic performance and behavior insights |
+| Report pages | 4 |
+| Students shown in report | 1,000 |
+| Subjects shown in report | 5 |
+| Attendance records | 100,000 |
+| Behavior records | 6,500 |
 
-1.  **Student Performance Dashboard** -- an at-a-glance overview of
-    student population, academic performance, and behavior.
-2.  **Student-Wise Performance Details** -- a detailed table containing
-    student and assessment-level records.
-3.  **Individual Student Profile** -- a drillthrough page that displays
-    the selected student's academic record.
-4.  **Student Performance Tooltip** -- a report-page tooltip with
-    contextual score and behavior information.
+## 1. About the Project
 
-The design uses a navy-blue, blue, red, and white academic theme with a
-consistent left navigation rail, page headers, cards, charts, and table
-styling.
+**Student Academic & Behavior Analytics** brings student information, assessment results, attendance records, and behavior events into one interactive Power BI report.
 
-## 🎯 Project Objectives
+The report is designed to help a viewer move from a school-level overview to more detailed student information. It combines KPI cards, slicers, charts, a detailed academic table, bookmark navigation, drillthrough, and a report-page tooltip.
 
--   Monitor the overall student population.
--   Compare average scores across subjects.
--   Review performance across classes and academic terms.
--   Understand the distribution of recorded behavior types.
--   Explore student-wise academic records.
--   Open a focused profile for an individual student using drillthrough.
--   Provide additional context through a report-page tooltip.
--   Make report navigation and analysis easier through slicers,
-    bookmarks, and interactive visuals.
+The dashboard focuses on two connected areas:
 
-## 🧰 Tools & Technologies
+- **Academic insights:** average scores by subject, class, and term.
+- **Behavior insights:** the count and distribution of recorded behavior types.
 
-  -----------------------------------------------------------------------
-  Tool / Technology                   Usage
-  ----------------------------------- -----------------------------------
-  **Microsoft Power BI Desktop**      Data modeling, DAX measures, report
-                                      pages, visuals, interactions, and
-                                      formatting
+## 2. Project Objectives
 
-  **Power Query**                     Data import and preparation
-                                      workflow
+- Present the overall student population and subject count.
+- Compare average scores across subjects.
+- Explore average scores across Classes 1–12.
+- Review term-wise performance for each subject.
+- Understand the distribution of behavior records.
+- Browse student-wise assessment records.
+- Open an individual student's academic profile through drillthrough.
+- Display contextual information through a report-page tooltip.
+- Provide interactive exploration through slicers and bookmarks.
 
-  **DAX**                             Calculated measures used in report
-                                      visuals
+## 3. Tools and Technologies
 
-  **CSV**                             Source data format
+| Technology | How it is used |
+|---|---|
+| **Microsoft Power BI Desktop** | Report creation, data modeling, visuals, filters, and interactions |
+| **Power Query** | Data import and preparation |
+| **DAX** | Measures for KPI cards and charts |
+| **CSV** | Source data files |
+| **GitHub** | Project version control and documentation |
 
-  **GitHub**                          Project versioning and
-                                      documentation
-  -----------------------------------------------------------------------
+## 4. Data Sources
 
-## 🗂️ Data Sources
+The report model uses four datasets.
 
-The report model uses four logical datasets:
+| Table | Main columns | Purpose |
+|---|---|---|
+| **Students** | `StudentID`, `Name`, `Gender`, `Class`, `Section` | Student details |
+| **Scores** | `StudentID`, `Subject`, `ExamType`, `Score`, `MaxScore`, `Term` | Academic assessment results |
+| **Attendance** | `StudentID`, `Date`, `Status`, `Reason` | Daily attendance records |
+| **Behavior** | `StudentID`, `Date`, `BehaviorType`, `Notes` | Recorded behavior events |
 
-  -----------------------------------------------------------------------
-  Dataset / Table         Main fields used        Purpose
-  ----------------------- ----------------------- -----------------------
-  **Students**            `StudentID`, `Name`,    Student identity and
-                          `Gender`, `Class`,      demographic/class
-                          `Section`               details
+### Dataset facts verified from the supplied CSV files
 
-  **Scores**              `StudentID`, `Subject`, Subject, term, and
-                          `ExamType`, `Score`,    exam-level academic
-                          `MaxScore`, `Term`      results
+- **Attendance:** 100,000 rows and 4 columns.
+  - Present: 90,048 records
+  - Absent: 9,952 records
+- **Behavior:** 6,500 rows and 4 columns.
+  - Disruptive: 1,333
+  - Late: 1,302
+  - Helpful: 1,299
+  - Participative: 1,294
+  - Absent without notice: 1,272
 
-  **Attendance**          `StudentID`, `Date`,    Daily attendance
-                          `Status`, `Reason`      records
+The report screenshot shows **1,000 students** and **5 subjects**.
 
-  **Behavior**            `StudentID`, `Date`,    Recorded student
-                          `BehaviorType`, `Notes` behavior events
-  -----------------------------------------------------------------------
+> **Data availability:** The project package includes the supplied Attendance and Behavior CSV files. The separate Students and Scores CSV files were not included in the uploads used to prepare this repository package. Their fields are present in the Power BI report model. Add the original Students and Scores CSV files to the `data/` folder if you want to share all source datasets separately.
 
-### Data notes
+### Important data interpretation
 
--   The supplied Attendance CSV contains **100,000 rows** and the fields
-    `StudentID`, `Date`, `Status`, and `Reason`.
--   The supplied Behavior CSV contains **6,500 rows** and the fields
-    `StudentID`, `Date`, `BehaviorType`, and `Notes`.
--   The report screenshot shows **1,000 students** and **5 subjects**.
--   The Students and Scores tables are part of the Power BI report
-    model. Their separate CSV files were not included among the files
-    supplied for this README package; add the original files to `data/`
-    if you want to distribute all source files separately.
--   Attendance records are event-level records. A student can have
-    multiple attendance rows because attendance is recorded across
-    multiple dates. Therefore, an absent-record count is not the same as
-    a distinct count of students who were ever absent.
+Attendance and behavior are recorded as multiple events/rows over time. For example, the 9,952 Absent attendance records are absence events, not 9,952 different students. Similarly, Behavior Count represents behavior records, not a distinct student count.
 
-## 🔗 Data Model & Relationships
+## 5. Data Model
 
-The report is designed around `StudentID` as the common student key. The
-intended relationship pattern is:
+`StudentID` is the common key used to connect student details with the related records.
 
-``` text
-                 Students
-                    |
-        ┌───────────┼───────────┐
-        |           |           |
-      Scores    Attendance   Behavior
+```text
+                         Students
+                       [StudentID]
+                            |
+             ┌──────────────┼──────────────┐
+             |              |              |
+           Scores        Attendance      Behavior
+        [StudentID]      [StudentID]    [StudentID]
 ```
 
-Recommended relationship configuration:
+The intended one-to-many relationship structure is:
 
--   `Students[StudentID]` → `Scores[StudentID]`
--   `Students[StudentID]` → `Attendance[StudentID]`
--   `Students[StudentID]` → `Behavior[StudentID]`
+- `Students[StudentID]` → `Scores[StudentID]`
+- `Students[StudentID]` → `Attendance[StudentID]`
+- `Students[StudentID]` → `Behavior[StudentID]`
 
-Use \*\*one-to-many (1:\*)\*\* relationships from the Students table to
-each activity/fact table, with the Students table on the `1` side.
-Confirm the relationship settings in Model view when opening the PBIX.
+The Students table is expected to be on the **one** side, with the related records on the **many** side. Check Model view in Power BI Desktop to confirm the relationship configuration in your copy of the report.
 
-## 📊 Dashboard Pages & Features
+## 6. Dashboard Pages
 
-### 1. Student Performance Dashboard
+### Page 1 — Student Performance Dashboard
 
-This is the main overview page. It combines slicers, KPI cards, academic
-charts, a behavior distribution chart, key insights, and bookmark-based
-views.
+The main page provides a consolidated view of student population, academic performance, and behavior patterns.
 
-**Slicers** - Class - Term - Section - Subject
+**Slicers**
+- Class
+- Term
+- Section
+- Subject
 
-**KPI cards** - Total Students - Total Subjects - Average Score - Male
-Students - Female Students
+**KPI cards**
+- Total Students
+- Total Subjects
+- Average Score
+- Male Students
+- Female Students
 
-**Charts and analysis** - **Average Score by Subject** -- compares
-average score across the five subjects. - **Average Score by Class
-(1--12)** -- compares the average score across classes. - **Average
-Score by Term and Subject** -- line chart showing term-wise subject
-performance. - **Behavior Count by Type** -- donut chart showing the
-share of each recorded behavior type.
+**Academic visuals**
+1. **Average Score by Subject** — compares average scores for English, Geography, History, Math, and Science.
+2. **Average Score by Class (1–12)** — compares average scores across the twelve classes.
+3. **Average Score by Term and Subject** — a line chart showing term-wise performance by subject.
 
-**Interactive views** - Academic View - Behavioral View - Normal View
+**Behavior visual**
+- **Behavior Count by Type** — a donut chart showing the number and share of behavior records for each behavior type.
 
-The bookmark buttons provide alternate visual states on the overview
-page. Slicers allow the report user to filter the dashboard by class,
-term, section, and subject.
+**Bookmark buttons**
+- Academic View
+- Behavioral View
+- Normal View
 
-#### Screenshot -- Main Dashboard
+The slicers and visuals support interactive filtering. Bookmark buttons switch between saved visual views on the main dashboard.
 
-![Student Performance
-Dashboard](screenshots/01-student-performance-dashboard.webp)
+![Student Performance Dashboard](screenshots/01-student-performance-dashboard.webp)
 
-### 2. Student-Wise Performance Details
+### Page 2 — Student Academic Records
 
-This page provides a detailed, scrollable table for reviewing
-student-level and assessment-level information.
+This page provides a detailed table for reviewing student and assessment-level information.
 
-**Table fields** - Student ID - Name - Class - Section - Subject -
-Score - MaxScore - Term - ExamType - Gender
+**Table columns**
+- StudentID
+- Name
+- Class
+- Section
+- Subject
+- Score
+- MaxScore
+- Term
+- ExamType
+- Gender
 
-The table includes conditional formatting on the Score field to make
-score ranges easier to scan. Since a student can have multiple subjects,
-terms, and exam types, the same StudentID can legitimately appear on
-multiple rows. Each row represents a related assessment record, not a
-duplicate student profile.
+The Score column uses conditional formatting to make score ranges easier to distinguish.
 
-#### Screenshot -- Student Academic Records
+**Why StudentID repeats:** A student can have multiple subjects, terms, and exam types. Each row represents an assessment record, so the same StudentID can correctly appear on multiple rows. This is expected in a student-wise academic detail table.
 
-![Student Academic
-Records](screenshots/02-student-academic-records.webp)
+![Student Academic Records](screenshots/02-student-academic-records.webp)
 
-### 3. Individual Student Profile
+### Page 3 — Individual Student Profile
 
-This page uses **Drillthrough** based on `Students[StudentID]`. From the
-student-wise detail page, a report user can right-click a student's
-record and open the Individual Student Profile page for that student.
+This page uses **Drillthrough** with `Students[StudentID]` as the drillthrough field.
 
-**Included elements** - Back button to return to the previous report
-page. - Student academic profile table. - Student ID, name, class,
-section, subject, term, exam type, score, and maximum score.
+From the Student Academic Records page, right-click a student's record and select **Drill through → Individual Student Profile**.
 
-The drillthrough filter keeps the page focused on the selected student.
-The table can show multiple assessment rows for that one student.
+The page displays:
+- StudentID and student name
+- Class and section
+- Subject
+- Term and exam type
+- Score and maximum score
+- Back button to return to the previous report page
 
-#### Screenshot -- Individual Student Profile
+The drillthrough filter focuses the page on the selected student. Multiple rows may appear because that student can have multiple assessment records.
 
-![Individual Student
-Profile](screenshots/03-individual-student-profile.webp)
+![Individual Student Profile](screenshots/03-individual-student-profile.webp)
 
-### 4. Student Performance Tooltip
+### Page 4 — Student Performance Tooltip
 
-This is a compact report-page tooltip designed to provide extra context
-when hovering over a supported visual or data point.
+This compact report page is configured as a **report-page tooltip**. It provides extra context when the user hovers over a visual that has this tooltip page assigned.
 
-**Included elements** - Average Score card. - Behavior Count card. -
-Behavior Count by Type column chart.
+**Tooltip elements**
+- Average Score card
+- Behavior Count card
+- Behavior Count by Type column chart
 
-The tooltip page uses a dedicated tooltip canvas size and is intended to
-be assigned through the source visual's **Format visual → General →
-Tooltips → Report page** settings.
+To assign it to a visual in Power BI Desktop, select the source visual and open **Format visual → General → Tooltips**. Set the tooltip type to **Report page** and select **Student Performance Tooltip**.
 
-#### Screenshot -- Student Performance Tooltip
+![Student Performance Tooltip](screenshots/04-student-performance-tooltip.webp)
 
-![Student Performance
-Tooltip](screenshots/04-student-performance-tooltip.webp)
+## 7. Key DAX Measures
 
-## 🧮 DAX Measures
-
-The report model contains measures used by the KPI cards and visuals.
-The following are readable reference definitions for the key
-calculations. If the PBIX contains a differently named or revised
-expression, the expression saved in the PBIX model is authoritative.
+The following measures document the main calculations used in the report. If a measure in the PBIX file has a different final expression or name, the expression saved in the PBIX model is authoritative.
 
 ### Total Students
 
-``` dax
-Total Students =
+```dax
+Total students =
 DISTINCTCOUNT(Students[StudentID])
 ```
 
-Counts unique students rather than the number of rows in a related fact
-table.
+Counts unique student IDs.
 
 ### Average Score
 
-``` dax
+```dax
 Average Score =
 AVERAGE(Scores[Score])
 ```
 
-Calculates the average of the recorded score values in the current
-filter context.
+Returns the average score in the current filter context.
 
 ### Male Students
 
-``` dax
+```dax
 Male Students =
 CALCULATE(
     DISTINCTCOUNT(Students[StudentID]),
@@ -255,7 +236,7 @@ CALCULATE(
 
 ### Female Students
 
-``` dax
+```dax
 Female Students =
 CALCULATE(
     DISTINCTCOUNT(Students[StudentID]),
@@ -265,59 +246,63 @@ CALCULATE(
 
 ### Behavior Count per Type
 
-``` dax
+```dax
 Behavior Count per type =
 COUNTROWS(Behavior)
 ```
 
-When `Behavior[BehaviorType]` is used as the chart category, the measure
-returns the count for each behavior type in the current filter context.
+Counts behavior records. When `Behavior[BehaviorType]` is used as the chart category, the measure returns the count for that type in the current filter context.
 
-> **Important:** The values in the report are filter-context dependent.
-> Slicers, cross-filtering, drillthrough, and visual interactions can
-> change the displayed results.
+### Average Attendance
 
-## 🎨 Design System
+```dax
+Average Attendance =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(Attendance),
+        Attendance[Status] = "Present"
+    ),
+    COUNTROWS(Attendance),
+    0
+)
+```
 
-The report uses a consistent academic dashboard palette:
+Calculates the proportion of attendance records marked Present. Set the measure format to **Percentage** in Power BI. The result responds to the current filter context.
 
-  Color              Hex         Intended use
-  ------------------ ----------- --------------------------------------------
-  Deep Navy          `#071B3A`   Main headers, table headers, primary text
-  Navy Blue          `#123B70`   Secondary text and navigation
-  Royal Blue         `#246BCE`   Chart series, borders, interactive accents
-  Professional Red   `#D62839`   Highlights and selected emphasis
-  Ice Blue           `#EAF1FA`   Alternate table rows and light panels
-  White              `#FFFFFF`   Cards and visual surfaces
-  Slate              `#52657D`   Supporting labels
-  Light Grid         `#E2E8F0`   Table and chart gridlines
+## 8. Design and Formatting
 
-The red accent is used sparingly to preserve readability and maintain a
-balanced navy-and-blue interface.
+The report uses a consistent academic theme built around navy blue, royal blue, red, and white.
 
-## 🧭 How to Use the Report
+| Color | Hex code | Use |
+|---|---|---|
+| Deep Navy | `#071B3A` | Main titles, table headers, primary text |
+| Navy Blue | `#123B70` | Navigation and secondary text |
+| Royal Blue | `#246BCE` | Charts, borders, and visual accents |
+| Professional Red | `#D62839` | Highlights and emphasis |
+| Ice Blue | `#EAF1FA` | Light panels and alternate table rows |
+| White | `#FFFFFF` | Cards and visual backgrounds |
+| Slate | `#52657D` | Supporting labels |
+| Light Grid | `#E2E8F0` | Gridlines and separators |
 
-1.  Open `Student_Performance_Dashboard.pbix` in **Power BI Desktop**.
-2.  If Power BI asks for source file locations, point it to the
-    appropriate CSV files or update the source paths in Power Query.
-3.  Use the Class, Term, Section, and Subject slicers to filter the main
-    dashboard.
-4.  Select a chart segment or bar to cross-filter related visuals.
-5.  Use **Academic View**, **Behavioral View**, or **Normal View** to
-    switch bookmark states.
-6.  Open **Student-Wise Performance Details** to browse assessment-level
-    rows.
-7.  Right-click a student's row or StudentID and choose **Drill through
-    → Individual Student Profile**.
-8.  Use the **Back** button on the profile page to return to the
-    previous page.
-9.  Hover over a visual with the tooltip page assigned to view the
-    contextual tooltip.
+The report uses red selectively as an accent, while navy and blue provide the main visual identity. The same theme is carried across the page headers, navigation buttons, KPI cards, charts, and tables.
 
-## 📁 Repository Structure
+## 9. How to Use the Report
 
-``` text
-Student-Performance-Dashboard/
+1. Download or clone this repository.
+2. Open `Student_Performance_Dashboard.pbix` in **Microsoft Power BI Desktop**.
+3. If Power BI requests source file locations, update the CSV paths in Power Query.
+4. On the main dashboard, use the Class, Term, Section, and Subject slicers.
+5. Select chart elements to cross-filter related visuals.
+6. Use Academic View, Behavioral View, and Normal View to switch bookmark states.
+7. Open Student Academic Records to browse detailed assessment rows.
+8. Right-click a student's record and choose **Drill through → Individual Student Profile**.
+9. Use the Back button on the profile page to return to the previous page.
+10. Hover over a visual configured with the report-page tooltip to view additional context.
+
+## 10. Repository Structure
+
+```text
+Student-Academic-Behavior-Analytics-Power-BI/
 │
 ├── README.md
 ├── Student_Performance_Dashboard.pbix
@@ -333,44 +318,33 @@ Student-Performance-Dashboard/
     └── 04-student-performance-tooltip.webp
 ```
 
-Add the original `Students.csv` and `Scores.csv` files to the `data/`
-folder if you plan to share the complete source dataset separately from
-the PBIX.
+If the original Students and Scores CSV files are available, place them in `data/` and update this documentation to show that all four source datasets are included.
 
-## 🚀 Future Improvements
+## 11. Future Enhancements
 
--   Add a dedicated attendance analysis page with present/absent trends.
--   Add class-wise and subject-wise score distribution analysis.
--   Add a date dimension for consistent time-based attendance and
-    behavior analysis.
--   Add a student search experience for faster profile navigation.
--   Add additional academic indicators such as score percentage and
-    performance bands, with clearly documented business rules.
--   Improve accessibility with descriptive visual titles, readable
-    contrast, and alt text.
+- Add a dedicated attendance analysis page with present/absent trends.
+- Add further class-wise and subject-wise score comparisons.
+- Add a date dimension for consistent date-based attendance and behavior analysis.
+- Add a student search experience for faster profile navigation.
+- Add clearly defined score percentages and performance categories.
+- Improve accessibility with descriptive visual titles, readable contrast, and alt text.
 
-## ⚠️ Notes & Limitations
+## 12. Important Notes
 
--   The project is an analytical report, not a student information
-    management system.
--   The screenshots show the report state at the time they were
-    captured; live values can change when filters or model data change.
--   The score thresholds used for conditional formatting should be
-    treated as presentation bands unless a formal grading policy defines
-    them.
--   The Behavior dataset contains behavior-event records; the event
-    count should not be interpreted as a count of unique students.
--   The PBIX is the primary deliverable and contains the Power BI
-    report/model. Separate source CSV availability depends on which
-    original files are included in the repository.
+- This project is a Power BI analytics report, not a student information management system.
+- Dashboard values can change when slicers, filters, or visual interactions are applied.
+- Attendance and behavior counts represent records/events, not necessarily unique students.
+- Repeated StudentIDs in the academic table are expected when a student has multiple assessment records.
+- Conditional-formatting score bands are visual indicators and should not be interpreted as an official grading policy unless formal thresholds are defined.
+- The PBIX file is the main report deliverable. Separate Students and Scores CSV files were not included in the files supplied for this package.
 
-## 👤 Author
+---
 
-**Your Name**\
-Add your GitHub profile, email, or portfolio link here.
+## Author
 
-------------------------------------------------------------------------
+**Vishakha Maisuriya**
 
-::: {align="center"}
-**Built with Microsoft Power BI \| Student Performance Analytics**
-:::
+- GitHub Profile: [vishakhamaisuriya17-hub](https://github.com/vishakhamaisuriya17-hub)
+- Project Repository: [Student Academic & Behavior Analytics – Power BI](https://github.com/vishakhamaisuriya17-hub/Student-Academic-Behavior-Analytics-Power-BI)
+
+**Built with Microsoft Power BI — Academic Insights & Behavior Insights**
