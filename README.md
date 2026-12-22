@@ -132,7 +132,7 @@ The dashboard contains exactly these five KPI cards at the top of the main page:
 | Icon | KPI Card | Value shown in the dashboard | What it represents |
 |---|---|---:|---|
 | 👨‍🎓 | **Total Students** | 1,000 | Unique students in the student dataset |
-| 📚 | **Total Subjects** | 5 | Subjects included in the academic analysis |
+| 📅 | **Average Attendance** | 90.05% | Overall student attendance percentage calculated from total present and absent records |
 | 📊 | **Average Score** | 49.87 | Overall average assessment score |
 | 👨 | **Male Students** | 525 | Unique male students |
 | 👩 | **Female Students** | 475 | Unique female students |
@@ -263,7 +263,7 @@ Counts behavior records. When `Behavior[BehaviorType]` is used as the chart cate
 ### Average Attendance
 
 ```dax
-Average Attendance =
+Average Attendance % =
 DIVIDE(
     CALCULATE(
         COUNTROWS(Attendance),
@@ -273,8 +273,6 @@ DIVIDE(
     0
 )
 ```
-
-Calculates the proportion of attendance records marked Present. Set the measure format to **Percentage** in Power BI. The result responds to the current filter context.
 
 ## 8. Design and Formatting
 
@@ -317,12 +315,14 @@ Student-Academic-Behavior-Analytics-Power-BI/
 ├── data/
 │   ├── Attendance.csv
 │   └── Behavior.csv
+    └── Scores.csv
+    └── Students.csv
 │
-└── screenshots/
-    ├── 01-student-performance-dashboard.webp
-    ├── 02-student-academic-records.webp
-    ├── 03-individual-student-profile.webp
-    └── 04-student-performance-tooltip.webp
+└── Screenshots/
+    ├── student-performance-dashboard.png
+    ├── student-academic-records.png
+    ├── individual-student-profile.png
+    └── student-performance-tooltip.png
 ```
 
 If the original Students and Scores CSV files are available, place them in `data/` and update this documentation to show that all four source datasets are included.
