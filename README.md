@@ -125,12 +125,19 @@ The main page provides a consolidated view of student population, academic perfo
 - Section
 - Subject
 
-**KPI cards**
-- Total Students
-- Total Subjects
-- Average Score
-- Male Students
-- Female Students
+**KPI cards — 5 overview indicators**
+
+The dashboard contains exactly these five KPI cards at the top of the main page:
+
+| Icon | KPI Card | Value shown in the dashboard | What it represents |
+|---|---|---:|---|
+| 👨‍🎓 | **Total Students** | 1,000 | Unique students in the student dataset |
+| 📚 | **Total Subjects** | 5 | Subjects included in the academic analysis |
+| 📊 | **Average Score** | 49.87 | Overall average assessment score |
+| 👨 | **Male Students** | 525 | Unique male students |
+| 👩 | **Female Students** | 475 | Unique female students |
+
+These cards provide a quick snapshot of the student population and academic results. Their values respond to the report's applicable filters and slicers.
 
 **Academic visuals**
 1. **Average Score by Subject** — compares average scores for English, Geography, History, Math, and Science.
