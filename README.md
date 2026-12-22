@@ -154,7 +154,7 @@ These cards provide a quick snapshot of the student population and academic resu
 
 The slicers and visuals support interactive filtering. Bookmark buttons switch between saved visual views on the main dashboard.
 
-![Student Performance Dashboard](screenshots/student-performance-dashboard.png)
+![Student Performance Dashboard](Screenshots/student-performance-dashboard.png)
 
 ### Page 2 — Student Academic Records
 
@@ -176,7 +176,7 @@ The Score column uses conditional formatting to make score ranges easier to dist
 
 **Why StudentID repeats:** A student can have multiple subjects, terms, and exam types. Each row represents an assessment record, so the same StudentID can correctly appear on multiple rows. This is expected in a student-wise academic detail table.
 
-![Student Academic Records](screenshots/student-academic-records.png)
+![Student Academic Records](Screenshots/student-academic-records.png)
 
 ### Page 3 — Individual Student Profile
 
@@ -194,7 +194,7 @@ The page displays:
 
 The drillthrough filter focuses the page on the selected student. Multiple rows may appear because that student can have multiple assessment records.
 
-![Individual Student Profile](screenshots/individual-student-profile.png)
+![Individual Student Profile](Screenshots/individual-student-profile.png)
 
 ### Page 4 — Student Performance Tooltip
 
@@ -207,7 +207,7 @@ This compact report page is configured as a **report-page tooltip**. It provides
 
 To assign it to a visual in Power BI Desktop, select the source visual and open **Format visual → General → Tooltips**. Set the tooltip type to **Report page** and select **Student Performance Tooltip**.
 
-![Student Performance Tooltip](screenshots/student-tooltip.png)
+![Student Performance Tooltip](Screenshots/student-tooltip.png)
 
 ## 7. Key DAX Measures
 
